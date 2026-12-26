@@ -1,0 +1,6 @@
+{
+  "name": "Annotation Folio — AI Data Annotation & Evaluation Portfolio",
+  "description": "Independent practice portfolio showcasing structured AI data annotation, text classification, quality assurance workflows, and downloadable Excel, Word, and PowerPoint deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
